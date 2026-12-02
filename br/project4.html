@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="dark">
+<head>
+  <!-- Metatags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio Marcos Lima | UX/UI Designer">
+  <meta name="keywords" content="marcos lima, marcos, lima, portfolio, ux, ui, designer,ux ui designer, web designer">
+  <meta name="author" content="Marcos Vinicius Martins de Lima">
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="../images/favicon.png">
+  <!-- Title -->
+  <title>Marcos Lima - UX/UI Designer | Product Designer</title>
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://flagcdn.io/css/flag-icons.min.css" />
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VEK3ZGQ4BC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VEK3ZGQ4BC');
+  </script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-md fixed-top" id="mainNav">
+      <div class="container">
+        <a href="./" class="navbar-brand">
+          <img src="../images/logo-light.svg" alt="Marcos Lima Logo" class="light-logo">
+          <img src="../images/logo-dark.svg" alt="Marcos Lima Logo" class="dark-logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse align-items-center justify-content-end" id="navbarMain">
+          <div class="navbar-nav ml-auto align-items-center">
+            <a class="nav-link" href="/br/#home">Início</a>
+            <a class="nav-link" href="/br/#about">Sobre</a>
+            <a class="nav-link" href="/br/#process">Processo</a>
+            <a class="nav-link" href="/br/#projects">Projetos</a>
+            <a class="nav-link" href="/br/#contact">Contato</a>
+            <button id="theme-toggle" class="nav-theme">
+              <i class="fas fa-sun light-logo"></i>
+              <i class="fas fa-moon dark-logo"></i>
+            </button>
+            <div id="language-toggle" class="btn-group" role="group" aria-label="Language Toggle">
+              <input type="radio" class="btn-check" name="btnradio" id="english" value="en" autocomplete="off">
+              <label class="btn" for="english"><a href="../project4.html" data-lang="en"><span class="fi fi-us"></span></a></label>
+              <input type="radio" class="btn-check" name="btnradio" id="portuguese" value="pt" autocomplete="off" checked>
+              <label class="btn" for="portuguese"><a href="/br/project4.html" data-lang="pt"><span class="fi fi-br"></span></a></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- Briefing -->
+  <section id="briefing">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12">
+          <p class="project-back"><a href="./#projects"><i class="proj-icon fas fa-arrow-left"></i><span>Voltar para Projetos</span></a></p>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 col-8">
+          <img class="img-fluid project" src="../images/projects/fieldservice/01.png" alt="FieldService">
+        </div>
+        <div class="col-lg col-md">
+          <div class="row project-name">
+            <div class="col-6">
+              <p>Nome do Projeto</p>
+              <h4>FieldService</h4>
+            </div>
+            <div class="col-6">
+              <p class="text-end">Empresa</p>
+              <h4 class="text-end">InnovareTI</h4>
+            </div>
+          </div>
+          <h5 class="mt-3">Briefing</h5>
+          <p>Nossos técnicos de campo precisam de um app para ajudá-los com seus agendamentos, para saber quando e onde é o serviço e o que fazer lá.</p>
+          <h5 class="mt-4">Problema</h5>
+          <ul>
+            <li>Hoje, tudo é em papel e eles querem reduzir isso;</li>
+            <li>Dificuldade em acompanhar o que é necessário levar, então levam todas as ferramentas;</li>
+            <li>Precisam de uma forma mais prática de gerenciar seu cronograma.</li>
+          </ul>
+          <h5 class="mt-4">Objetivo Principal</h5>
+          <p>Facilitar o processo de trabalho para os técnicos de campo.</p>
+          <h5 class="mt-4">Pesquisa</h5>
+          <h6>Entrevistas com Usuários:</h6>
+          <ul>
+            <li>Eles não querem usar papel (nem mesmo para coletar uma assinatura);</li>
+            <li>Forma fácil de saber onde, quando e com quem eles vão trabalhar;</li>
+            <li>Notificação de cada etapa concluída.</li>
+          </ul>
+          <h5 class="mt-4">Processo de Design</h5>
+          <ul>
+            <li>Entrevistar usuários e stakeholders;</li>
+            <li>Construir fluxo do usuário;</li>
+            <li>Desenhar o protótipo.</li>
+          </ul>
+          <h5 class="mt-4">Resolução</h5>
+          <p>Os trabalhadores sentiram que era um app fácil de usar e melhorou seu fluxo de trabalho. Agora eles podem gerenciar seu cronograma de forma mais eficiente e têm uma melhor visão geral de suas tarefas, tornando sua produtividade 6x mais rápida.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- User Flow -->
+  <section id="flowchart">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <h5 class="mb-4">Fluxo do Usuário</h5>
+          <div class="user-flow">
+            <img class="light-logo" src="../images/projects/fieldservice/flow-light.png" alt="User Flowchart">
+            <img class="dark-logo" src="images/projects/fieldservice/flow-dark.png" alt="User Flowchart">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Prototype -->
+  <section id="prototype">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <h5 class="mb-4">Protótipo</h5>
+          <div class="prot-imgs">
+            <img class="mobile" src="../images/projects/fieldservice/01.png" alt="">
+            <img class="mobile" src="../images/projects/fieldservice/02.png" alt="">
+            <img class="mobile" src="../images/projects/fieldservice/03.png" alt="">
+            <img class="mobile" src="../images/projects/fieldservice/04.png" alt="">
+            <img class="mobile" src="../images/projects/fieldservice/05.png" alt="">
+            <img class="mobile" src="../images/projects/fieldservice/06.png" alt="">
+            <img class="mobile" src="../images/projects/fieldservice/07.png" alt="">
+            <img class="mobile" src="../images/projects/fieldservice/08.png" alt="">
+            <img class="mobile" src="../images/projects/fieldservice/09.png" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Projects -->
+  <section id="other">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <h2>Outros Projetos</h2>
+        </div>
+      </div>
+      <div class="row">
+        <!-- Project Card -->
+        <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/gdni-motoristas/01.png" alt="GDNI Motoristas">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">GDNI Motoristas</h4>
+              <p class="project-desc">Um aplicativo para reservar um carro da frota do Grupo NotreDame Intermédica, onde você pode escolher um carro, agendar um dia para uso e verificar os detalhes do veículo.</p>
+              <p class="text-end case"><a class="case-link" href="/br/project1.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div>
+        <!-- /Project Card -->
+        <!-- Project Card -->
+        <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/coworking/01.png" alt="coWorking">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">coWorking</h4>
+              <p class="project-desc">Um aplicativo para reservar salas ou espaços individuais para Coworkings, onde você pode escolher por região, selecionar detalhes da sala, agendar e pagar pelo serviço.</p>
+              <p class="text-end case"><a class="case-link" href="/br/project2.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div>
+        <!-- /Project Card -->
+        <!-- Project Card -->
+        <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/invitee/01.png" alt="Invitee">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">Invitee</h4>
+              <p class="project-desc">Uma forma fácil de alocar nossos funcionários quando eles precisam vir ao escritório, para que possam agendar salas de reunião ou estações de trabalho respeitando as distâncias sociais.</p>
+              <p class="text-end case"><a class="case-link" href="/br/project3.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div>
+        <!-- /Project Card -->
+        <!-- Project Card -->
+        <!-- <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/fieldservice/01.png" alt="FieldService">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">FieldService</h4>
+              <p class="project-desc">Nossos trabalhadores de campo precisam de um app para ajudá-los com seus agendamentos, para saber quando e onde é e o que fazer lá.</p>
+              <p class="text-end case"><a class="case-link" href="/br/project4.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div> -->
+        <!-- /Project Card -->
+        <!-- Project Card -->
+        <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/amigo-secreto/01.png" alt="Amigo Secreto">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">Amigo Secreto</h4>
+              <p class="project-desc">Um aplicativo para criar, sortear e preparar um amigo secreto, com uma forma de obter mais informações sobre a pessoa que você escolhe e seus presentes desejados.</p>
+              <p class="text-end case"><a class="case-link" href="/br/project5.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div>
+        <!-- /Project Card -->
+        <!-- Project Card -->
+        <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/mobypharma/01.png" alt="MobyPharma">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">MobyPharma</h4>
+              <p class="project-desc">Redesign do app MobyPharma, usado para solicitação e pagamento de medicamentos, diretamente com a farmácia de sua escolha, com chat integrado, múltiplos métodos de pagamento e notícias sobre a filial da empresa.</p>
+              <p class="text-end case"><a class="case-link" href="/br/project6.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div>
+        <!-- /Project Card -->
+        <!-- Project Card -->
+        <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/phusion/01.png" alt="Phusion">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">Phusion</h4>
+              <p class="project-desc">Redesign do layout para o ERP PharmaPhusion, um sistema de gestão para farmácias de manipulação.</p>
+              <p class="text-end case"><a class="case-link" href="/br/project7.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div>
+        <!-- /Project Card -->
+        <!-- Project Card -->
+        <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/phusion-ia/01.png" alt="Phusion IA">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">Phusion IA</h4>
+              <p class="project-desc">Uma solução baseada em IA para o ERP PharmaPhusion, lendo prescrições e preenchendo automaticamente informações no sistema.</p>
+              <p class="text-end case"><a class="case-link" href="/project8.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div>
+        <!-- /Project Card -->
+        <!-- Project Card -->
+        <div class="col-lg-3 col-md-4">
+          <div class="project-img">
+            <img src="../images/projects/entouch/01.png" alt="Entouch Controls">
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h4 class="project-title">Entouch Controls</h4>
+              <p class="project-desc">Redesign do layout para o Portal Entouch Controls Portal para gestão de sistemas de ar-condicionado e refrigeração.</p>
+              <p class="text-end case"><a class="case-link" href="/br/project9.html"><span>Ver Projeto</span><i class="proj-icon fas fa-arrow-right"></i></a></p>
+            </div>
+          </div>
+        </div>
+        <!-- /Project Card -->
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-6">
+          <p class="copyright">Marcos Lima | 
+            <span>2007</span>
+             - 
+            <span>
+              <script>
+              document.write(new Date().getFullYear());
+              </script>
+            </span>
+          </p>
+        </div>
+        <div class="col-6">
+          <p class="nav-back"><a href="#briefing"><i class="back-icon fas fa-arrow-up"></i><span>Voltar ao Topo</span></a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+  <script src="https://kit.fontawesome.com/45eb6691d3.js" crossorigin="anonymous"></script>
+  <script src="../js/toggle.js"></script>
+</body>
+</html>
