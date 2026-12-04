@@ -221,12 +221,14 @@ ul li {
     background-color: var(--accent);
     color: #fff;
     font-weight: 600;
+    font-size: .75rem;
     border-radius: .5rem;
     margin-bottom: 1rem;
     transition: transform 0.3s ease;
     text-decoration: none;
     & .resume-icon {
       margin-right: .5rem;
+      font-size: .75rem;
     }
     &:hover {
       transform: translateY(-.25rem);
